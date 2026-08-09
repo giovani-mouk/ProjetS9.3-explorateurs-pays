@@ -12,10 +12,12 @@ Application de recherche de pays via l'API publique REST Countries.
 - Respect de `prefers-reduced-motion`
 
 ## API utilisée
-[REST Countries API](https://restcountries.com/) — `GET /v3.1/all`, aucune clé requise.
+[REST Countries.dev](https://countries.dev/countries) — `GET /countries`, aucune clé requise.
 
 ## Lancer le projet
 Ouvrir `index.html` dans un navigateur avec une connexion internet.
 
 ## Déploiement
 À déployer sur GitHub Pages, URL à ajouter ici après déploiement.
+Auteur: Giovani MOUKOKO
+Akieni Academy
