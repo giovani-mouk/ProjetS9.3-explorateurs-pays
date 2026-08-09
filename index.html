@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explorateur de pays</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Explorateur de pays</h1>
+  </header>
+
+  <main>
+    <section class="barre-outils">
+      <input type="text" id="recherche" placeholder="Rechercher un pays...">
+      <select id="continent">
+        <option value="tous">Tous les continents</option>
+        <option value="Africa">Afrique</option>
+        <option value="Europe">Europe</option>
+        <option value="Asia">Asie</option>
+        <option value="Americas">Amériques</option>
+        <option value="Oceania">Océanie</option>
+      </select>
+      <select id="tri">
+        <option value="none">Trier par...</option>
+        <option value="population-desc">Population (décroissant)</option>
+        <option value="population-asc">Population (croissant)</option>
+      </select>
+    </section>
+
+    <section id="etat-vide" class="etat-vide" hidden>
+      <p>Aucun pays ne correspond à cette recherche.</p>
+    </section>
+
+    <section id="grille-pays" class="grille-pays"></section>
+  </main>
+
+  <script src="pays.js"></script>
+</body>
+</html>
